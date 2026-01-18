@@ -1,0 +1,209 @@
+
+Lembar Identitas Pasien 
+Identitas Pasien 
+Terdiri atas 2 bagian : 
+Identitas diri pasien 
+Penyakit pada pasien yang perlu diperhatikan 
+
+Lampiran 1 
+REKAM MEDIS KEDOKTERAN GIGI 
+Nama Dokter : Alamat Praktek : Telepon : 
+No. File : ....................... 
+DATA PASIEN 
+Nama : 
+Tempat/Tgl Lahir : 
+No. Induk Kependudukan : 
+Jenis Kelamin : Laki - laki / Perempuan 
+Suku / Ras : 
+Pekerjaan : 
+Alamat Rumah : 
+Telepon Rumah : 
+Pekerjaan : 
+Alamat Kantor : 
+Telepon Seluler : 
+
+DATA MEDIS YANG PERLU DIPERHATIKAN 
+Golongan Darah : 
+Tekanan Darah : ....... / ..... Hypertensi / Hypotensi / Normal 
+Penyakit Jantung : Tidak Ada / Ada 
+Diabetes : Tidak Ada / Ada 
+Haemopilia : Tidak Ada / Ada 
+Hepatitis : Tidak Ada / Ada 
+Gastring : Tidak Ada / Ada 
+Penyakit lainnya : Tidak Ada / Ada 
+Alergi terhadap obat-obatan : Tidak Ada / Ada ....................................................................................................................... 
+Alergi terhadap makanan : Tidak Ada / Ada ....................................................................................................................... 
+
+Tangga Pencatatan Data : .......................... Tanda Tangan : .......................... 
+ODONTOGRAM 
+adalah suatu gambar peta mengenai keadaan gigi di dalam mulut yang merupakan bagian yang tak terpisahkan dari Rekam Medis Kedokteran Gigi. 
+
+Tujuan Umum : 
+Untuk mengetahui keadaan gigi geligi sesorang 
+Tujuan Khusus : 
+Memberikan gambaran umum keadaan gigi dan mulut pasien. 
+Merupakan dokumen legal yang dapat melindungi dokter gigi maupun pasien. 
+Sebagai resume keadaan gigi dan mulut pasien baik untuk kepentingan pasien maupun rujukan. 
+Sebagai dasar perencanaan perawatan/kebutuhan alat/ bahan kedokteran gigi melalui perhitungan DMF/T 
+Sebagai bahan penelitian. 
+Sebagai sarana identifikasi. 
+
+Dalam lembar Odontogram, selain dicantumkan gambar Odontogram, juga dicatatkan informasi – informasi penting mengenai keadaan gigi dan mulut pasien. Yang dicatatkan pada lembar Odontogram adalah hanya informasi yang tidak mudah berubah. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Pengisian Odontogram 
+Pemeriksaan terhadap seluruh keadaan gigi dan mulut pasien dilakukan dan dicatat pada kunjungan pertama atau kesempatan pertama sehingga memberikan gambaran keadaan secara keseluruhan 
+Selama perawatan belum mencapai restorasi tetap, tidak perlu dilakukan perbaikan odontogram. 
+Setelah perawatan mencapai restorasi tetap, dapat dilakukan koreksi pada gambar odontogram yang ada, dan diberikan paraf dan tanggal perubahan. 
+Jika koreksi dinilai sudah terlalu banyak, dapat dibuat odontogram baru. Odontogram lama tetap dilampirkan sebanyak 2 odontogram yang lama. 
+Jika kunjungan pasien terakhir kali sudah lebih dari satu tahun, dibuatkan odontogram baru. 
+
+TABEL PERAWATAN DIISI GIGI YANG DILAKUKAN PERAWATAN PADA TANGGAL DIRAWAT 
+Terdiri dari : 
+Tanggal 
+Gigi yang dirawat 
+Keluhan / diagnosa 
+Kode ICD 10 
+Perawatan 
+Paraf dokter gigi 
+Keterangan 
+
+
+DAFTAR SINGKATAN DAN SIMBOL – SIMBOL PADA ODONTOGRAM 
+I. KETENTUAN UMUM 
+1. Penulisan menggunakan FDI (Federation Dentaire Internationale) Numbering System. 
+2. Permukaan/Lokasi /posisi caries atau tambalan wajib di isi : 
+MODVL M = Mesial, O = Occusal, D = Distal, V = Vestibular, L = Lingual 
+3. Restorasi gigi, digunakan warna hitam-putih. 
+4. Restorasi yang mempunyai warna sama dengan gigi, digunakan tanda arsir, dan dijelaskan pada  tabel. 
+5. Restorasi logam atau amalgam, digunakan warna hitam penuh. 
+6. Inlay digambarkan sama dengan tambalan, namun dirinci pada tabel 
+
+
+Catatan : 
+Jika akan digunakan warna, maka: 
+untuk logam berwarna emas  : warna merah 
+untuk Amalgam/logam biasa : warna hitam 
+untuk restorasi berwarna sama dengan gigi: warna hijau -untuk Fissure sealant (restorasi pencegahan) = merah muda 
+
+II. KETENTUAN KHUSUS 
+Singkatan permukaan/Lokasi/posisi caries atau tambalan ditulis dengan huruf kapital/besar, di depan singkatan yang lain. Misal : O car (Occlusal caries); MO amf (Mesial Occlusal amalgam filling); 
+Singkatan kondisi lain (keadaan gigi, bahan restorasi, restorasi, dan protesa) ditulis dengan huruf kecil; 
+Bila satu gigi memiliki dua atau lebih keterangan akan kondisi giginya, maka tiap singkatan dari kondisi gigi tersebut di beri tanda (-). Misal : gigi 16 : O cof-rct; gigi 46: mis-pon-pob 
+Keterangan tambahan tentang kondisi gigi yang tidak terdapat pada daftar singkatan, bisa ditambah tanda (“………”). Misal : gigi 12: cfr “ ½ insisal” (crown fracture “ ½ insisal”) 
+
+Daftar Singkatan 
+
+Simbol-simbol Odontogram 
+
+
+= Tambalan Amalgam = amf = Tambalan Composite (di arsir) (cof) 
+= di arsir 
+= pit dan fissure sealant = (fis) = gigi non-vital (nvt) 
+= Perawatan Saluran Akar (rct) 
+= gigi tidak ada, tidak diketahui ada atau tidak ada. (non) 
+= Un-Erupted  (une)
+ = Partial Erupt (pre) 
+= Normal/ baik (sou) 
+= Anomali (ano) Pegshaped, micro, fusi, etc 
+
+= Caries = Tambalan sementara (car) (garis batas caries dibuat sesuai posisi caries, dan di posisi caries ditulis di tabel, misal O-car) 
+= fracture (cfr) 
+= Tambalan Amalgam pada gigi non vital = Root Canal Filling ( ..... amf -rct) 
+= Tambalan Composite pada gigi non-vital = Root Canal Filling ( ..... cof -rct) 
+= Full metal crown pada gigi vital (fmc) 
+= Full metal crown pada gigi non-vital  (fmc-rct) 
+= Porcelain crown pada gigi vital (poc) 
+= Porcelain crown pada gigi non vital (poc-rct) 
+= Sisa Akar  (rrx) = Gigi hilang (mis) 
+
+= Implant + Porcelain crown  (ipx - poc) 
+
+= Full metal bridge 3 units.  (meb) (masing-masing gigi dijelaskan, Pontic =PON) 
+
+= Porcelain bridge 4 units  (pob) 
+
+= full metal cantilever bridge (meb) 
+
+= Partial Denture/ Full Denture (frm =Frame; acr = Acrylic) 
+
+= Migrasi/ Version/Rotasi dibuat panah 
+sesuai arah 
+Contoh Pengisian Odontogram Dewasa 
+FORMULIR PEMERIKSAAN ODONTOGRAM (DEWASA) 
+
+
+
+
+
+Occlusi : Normal Bite / Cross Bite / Steep Bite Torus Palatinus : Tidak Ada / Kecil / Sedang / Besar / Multiple Torus Mandibularis : Tidak ada / sisi kiri / sisi kanan / kedua sisi Palatum : Dalam / Sedang / Rendah Diastema : Tidak Ada/ Ada: (dijelaskan dimana dan berapa lebarnya) ........................................... Gigi Anomali   : Tidak Ada / Ada: (dijelaskan gigi yang mana, dan bentuknya) ...................................... Lain-lain : (hal-hal yang tidak tercakup diatas) ........................................................................... 
+D : ...... M : ....... F : ...... 
+Jumlah photo yang diambil…………………. (digital/intraoral)* Jumlah rontgen photo yang diambil ………..(Dental/PA/OPG/Ceph)* 
+
+Lampiran Pelengkap 
+Merupakan bagian akhir dari rekam medis kedokteran gigi. Pada lampiran pelengkap disimpan berbagai hal yang melengkapi perawatan yang dilakukan, misalnya : x-ray pasien, hasil laboratorium termasuk juga Persetujuan Tindakan Kedokteran (Informed Consent) dan Penolakan Tindakan Kedokteran (Informed Refusal). 
+Persetujuan tindakan kedokteran terdiri atas 2 bagian : 
+a. Bagian dokumentasi pemberian informasi 
+b. Bagian persetujuan tindakan kedokteran 
+
+Penolakan tindakan kedokteran juga terdiri dari 2 bagian : 
+a. Bagian dokumentasi pemberian informasi 
+b. Bagian penolakan tindakan kedokteran 
+
+Bagian dokumentasi pemberian informasi dan bagian persetujuan atau penolakan tindakan kedokteran harus berada pada satu lembar yang utuh, untuk memastikan bahwa pasien atau wali/keluarga pasien mengetahui dengan benar informasi yang disetejui atau ditolaknya. 
+Contoh Format Dokumentasi Pemberian Informasi 
+
+Contoh Format Persetujuan Tindakan Kedokteran 
+Contoh Format Penolakan Tindakan Kedokteran 
+penolakan 
+Saya memahami perlunya dan manfaat tindakan tersebut sebagaimana telah dijelaskan seperti diatas kepada saya, termasuk resiko dan komplikasi yang mungkin timbul jika tindakan tersebut tidak dilakukan. Saya juga menyadari bahwa oleh karena ilmu kedokteran bukanlah ilmu pasti, maka keberhasilan tindakan kedokteran bukanlah keniscayaan, melainkan sangat bergantung kepada izin Tuhan Yang Maha Esa. 
+Prosedur Pengisian Rekam Medis 
+Kadang diperlukan pemutakhiran terhadap data pasien, data penyakit yang perlu mendapat perhatian maupun Odontogramnya. Pemutakhiran ini tidak perlu dilakukan pada setiap kunjungan, namun dilakukan dengan alur diagram sebagai berikut : 
+Bagaimana Prosedur Pengisian Rekam Medis: 
+
+Penjelasan Diagram : 
+Saat pasien datang, jika ada keluhan akut, segera atasi dahulu keluhan pasien. 
+Jika kunjungan pasien tersebut adalah kunjungan pertama, segera setelah kondisi akut teratasi, pasien diminta mengisi data, dan dibuatkan odontogram. 
+Jika kunjungan tsb bukan kunjungan pertama, namun sudah lebih dari satu tahun sejak kunjungan terakhir, maka pasien memeriksa kembali datanya dan dibuatkan odontogram baru. 
+Jika kunjungan terakhir belum satu tahun, maka perawatan dilakukan hingga restorasi tetap, dan setelah restorasi tetap, odontogram dikoreksi (update) dan diberi paraf. Jika koreksi sudah penuh atau mengganggu odontogram, maka dibuatkan odontogram baru. 
+Kunjungan selesai. 
+
+PENYIMPANAN, PEMUSNAHAN DAN KERAHASIAAN REKAM MEDIS KEDOKTERAN GIGI 
+Setiap dokter gigi wajib membuat rekam medis setelah memberikan pelayanan praktek kedokteran gigi kepada pasiennya dengan menuliskan semua pelayanan yang telah dilakukan. Keberadaan rekam medis di kedokteran gigi selain bermanfaat untuk pelayanan, pendidikan dan pembiayaan, rekam medis juga merupakan alat bukti tertulis utama yang bermanfaat dalam penyelesaian masalah hukum, disiplin dan etik maupun untuk kepentingan identifikasi jika pasien mengalami musibah. 
+Untuk itu penyimpanan dan pemusnahan rekam medis harus dilakukan sesuai ketentuan yang ada. Selama rekam medis Kedokteran Gigi ini belum dimusnahkan, maka sarana pelayanan kesehatan seperti Rumah Sakit, Puskesmas, Klinik, Dokter Gigi praktik mandiri bertanggung jawab atas penyimpanan dan pemeliharaannya demi menjaga kerahasiaan isi dari rekam medis tersebut. Rekam medis wajib disimpan sekurang-kurangnya untuk jangka waktu 5 (lima) tahun terhitung dari tanggal terakhir pasien berobat. Jika memungkinkan rekam medis dapat disimpan dalam bentuk elektronik. 
+Ringkasan pulang perawatan, persetujuan tindakan medis (Informed Consent) dan Odontogram terakhir wajib disimpan paling sedikit 10 (sepuluh) tahun terhitung dari ringkasan tersebut dibuat. 
+Apabila batas waktu penyimpanan terlampaui, rekam medis dapat dimusnahkan. Meski peraturan mengijinkan pemusnahan rekam medis setelah jangka waktu tersebut, sangat disarankan untuk tetap menyimpan rekam medis kedokteran gigi, khususnya Odontogram selama ruang penyimpanan masih memungkinkan dan jika memungkinkan dapat berupa softcopy. 
+Informasi tentang isi Rekam Medis harus dijaga bersama kerahasiannya oleh seluruh tenaga kesehatan (termasuk dokter gigi), petugas pengelola rekam medis dan pimpinan sarana pelayanan Kesehatan. Informasi tentang Rekam Medis hanya dapat dibuka dalam hal : 
+Untuk kepentingan kesehatan pasien. 
+Memenuhi permintaan aparatur penegah hukum. 
+Permintaan atau persetujuan pasien sendiri. 
+Permintaan institusi tertentu sesuai undang-undang. 
+Untuk kepentingan penelitian, pendidikan, atau audit medik sepanjang tidak menyebut identitas pasien. 
+
+Permintaan informasi tentang Rekam Medis ini harus dilakukan secara tertulis kepada pimpinan sarana pelayanan Kesehatan atau dokter gigi praktik mandiri. 
+Jika isi rekam medis pasien diperlukan oleh pasien atau orang yang diberi kuasa atau atas persetujuan tertulis pasien, maka dokter gigi cukup memberikan ringkasan rekam medis dalam kurun waktu yang diperlukan. Pemberian informasi isi rekam medis ini tidak perlu dilakukan dengan membuat fotocopy atau menyerahkan rekam medis secara lengkap kepada pihak lain termasuk kepada pasien. Permintaan rekam medik dapat juga dilakukan oleh ahli waris pasien jika pasien sudah meninggal dunia. 
+Ketentuan penyimpanan, pemusnahan dan kerahasiaan rekam medis kedokteran gigi ini sesuai peraturan yang berlaku saat ini, jika ada perubahan akan mengikuti peraturan/ketentuan yang terbaru. 
